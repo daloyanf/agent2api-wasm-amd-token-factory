@@ -1,0 +1,23 @@
+[package]
+name = "agent2api-wasm-amd-token-factory"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+description = "Agent2API 提供商插件：AMD Token Factory（OpenAI 兼容接口，API Key 登录）"
+repository = "https://github.com/daloyanf/agent2api-wasm-amd-token-factory"
+
+[lib]
+name = "amd_token_factory"
+crate-type = ["cdylib"]
+
+[dependencies]
+agent2api-wasm-sdk = { git = "https://github.com/ProvidersPlugin/Agent2Providers", branch = "beta" }
+serde_json = "1"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

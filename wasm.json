@@ -1,0 +1,22 @@
+{
+  "abi": 1,
+  "verified": false,
+  "requires": [
+    "http.v1",
+    "resources.v1",
+    "accounts.cas.v1",
+    "accounts.identity.v1",
+    "clock.v1",
+    "catalog.v1",
+    "catalog.accounts.v1",
+    "state.v1",
+    "chat.stream.v1",
+    "login.forms.v1",
+    "errors.v1"
+  ],
+  "origins": [
+    "https://developer.amd.com.cn"
+  ],
+  "memory_mib": 128,
+  "concurrency": 8
+}
