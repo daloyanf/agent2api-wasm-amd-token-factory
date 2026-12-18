@@ -1,8 +1,8 @@
 {
   "id": "agent2api-wasm-amd-token-factory",
   "name": "AMD Token Factory",
-  "description": "接入 AMD Token Factory（developer.amd.com.cn）的 OpenAI 兼容接口：API Key 登录、流式对话（自动清洗上游 SSE 的非标准事件）、每日额度/用量查询（含今日档位：基础档 / 兑换档）。模型目录与上下文长度、视觉/工具/推理能力位全部继承上游 /models，不内置硬编码模型；自带每分钟 30 次的账号限流，并向宿主申报同一 API Key 默认最多 8 个并发请求。",
-  "version": "0.1.0",
+  "description": "接入 AMD Token Factory（developer.amd.com.cn）的 OpenAI 兼容接口：API Key 登录、流式对话（清洗上游 SSE）、每日额度/用量查询。模型目录、上下文与工具/视觉/推理能力位继承上游 /models，并保留文档列出的附加元数据；默认每账号 30 RPM，查询用量后采用上游返回的 rpm_limit，向宿主申报默认最多 8 个并发；解析文档列出的多种错误格式，透传 Retry-After，对 502/503 退避、其他确定性 4xx 不重试。",
+  "version": "0.1.1",
   "protocol": 1,
   "providers": [
     {

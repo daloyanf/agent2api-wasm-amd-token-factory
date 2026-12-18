@@ -1,6 +1,6 @@
 [package]
 name = "agent2api-wasm-amd-token-factory"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "AGPL-3.0-only"
 description = "Agent2API 提供商插件：AMD Token Factory（OpenAI 兼容接口，API Key 登录）"
