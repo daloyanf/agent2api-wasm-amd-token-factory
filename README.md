@@ -108,3 +108,13 @@ Token Factory 是 AMD 官方的免费试用与开发服务，官方条款写明�
 ## 许可证
 
 [AGPL-3.0-only](./LICENSE)，与 `agent2api-wasm-sdk` 一致。
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=daloyanf%2Fagent2api-wasm-amd-token-factory&type=date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=daloyanf/agent2api-wasm-amd-token-factory&type=date&theme=dark&legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=daloyanf/agent2api-wasm-amd-token-factory&type=date&legend=top-left" />
+    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=daloyanf/agent2api-wasm-amd-token-factory&type=date" />
+  </picture>
+</a>
